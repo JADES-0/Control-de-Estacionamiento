@@ -1,0 +1,112 @@
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Estasonamiento control.exe
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Estasonamiento control.deps.json
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Estasonamiento control.runtimeconfig.json
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Estasonamiento control.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Estasonamiento control.pdb
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\obj\Debug\net8.0\Estasonamiento control.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\obj\Debug\net8.0\Estasonamiento control.AssemblyInfoInputs.cache
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\obj\Debug\net8.0\Estasonamiento control.AssemblyInfo.cs
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\obj\Debug\net8.0\Estasonamiento control.csproj.CoreCompileInputs.cache
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\obj\Debug\net8.0\Estasonamiento control.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\obj\Debug\net8.0\refint\Estasonamiento control.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\obj\Debug\net8.0\Estasonamiento control.pdb
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\obj\Debug\net8.0\Estasonamiento control.genruntimeconfig.cache
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\obj\Debug\net8.0\ref\Estasonamiento control.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.ApplicationInsights.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.AI.DependencyCollector.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.AI.EventCounterCollector.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.AI.WindowsServer.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.ApplicationInsights.WorkerService.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Logging.ApplicationInsights.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\obj\Debug\net8.0\Estasonamiento control.csproj.AssemblyReference.cache
+C:\Users\johan\source\repos\Estasonamiento control\Estasonamiento control\obj\Debug\net8.0\Estasona.DD5BF466.Up2Date
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Estasonamiento control.exe
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Estasonamiento control.deps.json
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Estasonamiento control.runtimeconfig.json
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Estasonamiento control.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Estasonamiento control.pdb
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.ApplicationInsights.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.AI.DependencyCollector.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.AI.EventCounterCollector.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.AI.WindowsServer.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.ApplicationInsights.WorkerService.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Logging.ApplicationInsights.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\obj\Debug\net8.0\Estasonamiento control.csproj.AssemblyReference.cache
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\obj\Debug\net8.0\Estasonamiento control.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\obj\Debug\net8.0\Estasonamiento control.AssemblyInfoInputs.cache
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\obj\Debug\net8.0\Estasonamiento control.AssemblyInfo.cs
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\obj\Debug\net8.0\Estasonamiento control.csproj.CoreCompileInputs.cache
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\obj\Debug\net8.0\Estasona.DD5BF466.Up2Date
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\obj\Debug\net8.0\Estasonamiento control.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\obj\Debug\net8.0\refint\Estasonamiento control.dll
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\obj\Debug\net8.0\Estasonamiento control.pdb
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\obj\Debug\net8.0\Estasonamiento control.genruntimeconfig.cache
+C:\Users\Estudiantes\Documents\ncq\Estasonamiento control v2 terminal\Estasonamiento control\obj\Debug\net8.0\ref\Estasonamiento control.dll
